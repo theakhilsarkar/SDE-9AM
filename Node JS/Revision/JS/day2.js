@@ -2,7 +2,7 @@
 
 const arr = [10, 15, 20, 35, 45]; // yes
 
-function evenNumbers(arr) {
+const evenNumbers = (arr) => {
   const nums = [];
   for (let i = 0; i < arr.length; i++) {
     if (arr[i] % 2 == 0) {
@@ -10,6 +10,6 @@ function evenNumbers(arr) {
     }
   }
   return nums;
-}
+};
 
 console.log("even number is = " + evenNumbers(arr));
