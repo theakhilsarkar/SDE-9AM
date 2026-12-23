@@ -11,6 +11,8 @@
 // planning + execution
 // backend + frontend
 
+// 1. AI - 1700 lines 
+
 // problem defination
 
 // dukan fastfood
