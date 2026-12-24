@@ -21,3 +21,13 @@ console.log("hello world");
 // cd - change directory(folder)
 
 // API -  url frontend backend
+
+// node project
+// folder, package.json = contain all packages entries.
+
+// cmd for create node project = npm init -y
+
+// module use 1 way
+
+// 1. commonjs - old
+// 2. module system - new
