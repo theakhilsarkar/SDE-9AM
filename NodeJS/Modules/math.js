@@ -40,7 +40,6 @@ module.exports = {
   areaOfCircle,
 };
 
-
 // custome module for math.js
 
 // sum,div,mult,sub,cube,areaof circle,trianle,square,rectangle
