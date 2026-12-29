@@ -9,3 +9,10 @@ console.log(chalk.yellow("hello world"));
 
 // report card - weak
 // 
+
+
+// software - 1000
+
+
+// change -> api -> server
+// 9 to 7, 8
