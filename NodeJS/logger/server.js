@@ -55,3 +55,9 @@ server.listen(4040, () => {
 
 // www.google.com/ -> /
 // www.google.com/changePassword -> /changePassword
+
+
+// www.google.com --> domain name unique accross the world
+// www.google.com/login
+// www.google.com/home
+// www.google.com/profile

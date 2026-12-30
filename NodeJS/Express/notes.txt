@@ -1,0 +1,14 @@
+
+
+// backend = server + database 
+
+// server = express = request & response manage
+// database = mongodb = store & manage data.
+
+
+// client -> api -> server -> database 
+// database -> server -> api -> client 
+
+// database ?
+// types 
+// mongodb 
