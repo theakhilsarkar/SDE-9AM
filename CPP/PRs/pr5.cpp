@@ -8,7 +8,7 @@ private:
     string title, author, duedate;
     int quantity, isbn_no;
 
-public:
+protected:
     void setTitle(string title)
     {
         this->title = title;
@@ -215,6 +215,7 @@ public:
 
 class LibraryManagementSystem
 {
+public:
     Book b1;
     Magazine m1;
     DVD d1;
@@ -222,5 +223,10 @@ class LibraryManagementSystem
 
 int main()
 {
+    LibraryManagementSystem system;
+
+    system.b1.addItem();
+    system.b1.displayDetail();
+
     return 0;
 }
